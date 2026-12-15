@@ -1,1 +1,0 @@
-# ict1202-practice
